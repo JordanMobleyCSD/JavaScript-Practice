@@ -9,3 +9,7 @@ function alphabetPosition(text) {
 
 console.log(alphabetPosition("Latori gave us eight, count them eight challenges!"))
 console.log("Latori gave us eight, count them eight challenges!")
+
+//This one I wanted to test using a method I hadn't before, recently I learned about using .map so that first came to mind 
+// knowing that it allows me to copy the data of a array, I knew I would need to replace or reassign the values 
+// which led me to .replace regexand learning about ASCII 

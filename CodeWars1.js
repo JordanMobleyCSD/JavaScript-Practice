@@ -11,3 +11,8 @@ function getSum(a, b){
 }
 
 console.log(getSum(1, 5))
+
+
+// For this problem my initial thought was how to iterate between two numbers without a predetermined 
+// array or list, like we normall do, then I came across the .Math on w3 and mdn that establihses several mathmatic methods 
+// essentially creating said range 

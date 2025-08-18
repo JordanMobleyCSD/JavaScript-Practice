@@ -19,3 +19,8 @@ function isPangram(string){
 
 
 console.log(isPangram("The quick brown fox jumps over the lazy dog"))
+
+//Again another version of a palindorme/isogram just adjusting what you're checking for 
+// In this one however, we don't have a predetermined stipuluation so we would have to create the data we are checking for 
+// In the others we were checking the words themsevles but this time we are checking if the words contain 
+// a certain set of data 

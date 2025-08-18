@@ -12,3 +12,6 @@ console.log(solution("abc", "bc"))
 console.log(solution("abc", "ac"))
 console.log(solution("jordan", "rdan"))
 
+//Again another version that came up with a "word" challenge so to speak 
+// To me it follows the isogram a bit more, but with finding the endsWith method 
+// it allows us to check for matching endings of strings 

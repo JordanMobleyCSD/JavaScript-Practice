@@ -10,3 +10,7 @@ function isIsogram(str){
 
 console.log(isIsogram("Hello"))
 console.log(isIsogram("How"))
+
+//To me this one is similar to the palindrome challenge 
+//I'm going to be checking the status of a word so the best method is to clean the word first 
+// then check for the stipulations after 

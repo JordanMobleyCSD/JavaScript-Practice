@@ -17,3 +17,7 @@ function expandedForm(num) {
 
 console.log(expandedForm(12))
 console.log(expandedForm(753))
+
+//The learn javascript came to mind first with the conversion of a number to a string method 
+// from there I knew we would use push method as we were techncially creating new numbers 
+// The .repeat took some looking up to find as I learned that it replaces the remaining integers with the 0 to "expand" the numbers

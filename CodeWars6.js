@@ -14,3 +14,8 @@ function dontGiveMeFive(start, end) {
 }
 
 console.log(dontGiveMeFive(1,20))
+
+//So the function give us the parameters of our data set which is the start and end 
+// essentially mimicking an array or list 
+// We need to iterate through this data and isolate anything with a 5 in it 
+// ! allows us to target a specific digit 
